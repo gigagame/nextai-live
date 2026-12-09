@@ -11,6 +11,6 @@ Store all product cover images in this folder.
 `https://public-files.gumroad.com/znnacygjiu691z0hyu9whh4zix06`
 
 When adding or replacing a cover, upload the image file here, then update the corresponding image `src` in `products/index.html` to:
-`/assets/products/[google-ads-ai-max.webp](https://public-files.gumroad.com/znnacygjiu691z0hyu9whh4zix06)`
+`/assets/products/google-ads-ai-max.webp`
 
 Keep filenames stable when replacing an image so the product page URL does not need to change.
