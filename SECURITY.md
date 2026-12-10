@@ -1,21 +1,19 @@
 # Security Policy
 
-## Supported Versions
+## Supported project
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+The current public version of 2NextAI hosted from this repository is supported.
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+## Reporting a vulnerability
 
-## Reporting a Vulnerability
+Please do not publish security vulnerabilities in public issues, discussions, or social media.
 
-Use this section to tell people how to report a vulnerability.
+Use GitHub's **Report a vulnerability** option in the repository's **Security** tab to submit a private report. Include:
+- A clear description of the issue and its potential impact.
+- The affected page, file, or workflow.
+- Reproduction steps or a proof of concept, avoiding access to or disclosure of other users' data.
+- Any suggested mitigation.
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+We aim to acknowledge a report within 5 business days and provide status updates as the investigation progresses. Please allow reasonable time for validation and remediation before public disclosure.
+
+If GitHub's private reporting option is not available, do not post exploit details publicly; contact the repository maintainer through their GitHub profile and request a private reporting channel.
