@@ -258,8 +258,10 @@
     const priceText = card.querySelector('.price')?.textContent || '';
     const value = Number((priceText.match(/[0-9]+(?:\\.[0-9]+)?/) || [])[0]) || 0;
     const destination = new URL(link.href);
-    const provider = destination.hostname.includes('gumroad.com') ? 'gumroad'
-      : destination.hostname.includes('paypal.com') ? 'paypal' : destination.hostname;
+    const isGumroadHost = destination.hostname === 'gumroad.com' || destination.hostname.endsWith('.gumroad.com');
+    const isPayPalHost = destination.hostname === 'paypal.com' || destination.hostname.endsWith('.paypal.com');
+    const provider = isGumroadHost ? 'gumroad'
+      : isPayPalHost ? 'paypal' : destination.hostname;
 
     gtag('event', 'purchase_click', {
       currency: 'USD',
