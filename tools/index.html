@@ -501,12 +501,38 @@ footer{
 
 @media(max-width:850px){
 
+  nav{
+    height:auto;
+    min-height:72px;
+    padding:12px 0;
+    gap:12px;
+    align-items:center;
+  }
+
+  .links{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:flex-end;
+    gap:10px 14px;
+  }
+
   .grid{
     grid-template-columns:1fr 1fr;
   }
 
+}
+
+@media(max-width:560px){
+
+  nav{
+    align-items:flex-start;
+  }
+
   .links{
-    display:none;
+    width:100%;
+    justify-content:flex-start;
+    gap:8px 12px;
+    font-size:13px;
   }
 
 }
